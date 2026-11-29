@@ -75,7 +75,7 @@ crud.py `criar_vaga()` após isso o programa irá mostrar o id e a vaga que foi 
 Como a primeira este passo usa as mesma funções `cadastrar()`, `ler_dados()` do app.py e `criar_vagas()`
 do crud.py para inserir no banco de dados o exemplo de cadastro e mostrar o id e a vaga cadastrada.
 
-![Cadastro da segunda vaga](/imagens/cadastro2.png)
+![Cadastro da segunda vaga](imagens/cadastro2.png)
 
 ### Passo 3:Lista dos cadastros
 
@@ -84,7 +84,7 @@ acontece por meio da função `listar()` do app.py que utiliza a variavel vagas 
 `listar_vaga()` do arquivo crud.py que faz um select de todos os campos da tabela do banco de dados
 retornando as vagas ordenadas pelo id por meio de um for que percorre as vagas.
 
-![Lista dos cadastros do banco de dados](/imagens/listar_vaga.png)
+![Lista dos cadastros do banco de dados](imagens/listar_vaga.png)
 
 ### Passo 4:Atualizar um cadastro
 
@@ -94,7 +94,7 @@ select com o where sendo o id digitado e chama a função `atualizar_vaga()` tam
 usuario colocará os novos dados e acontecerá um update pela função e uma função commit, dai a vaga será
 atualizada.
 
-![Atualizaçãode um dos cadastros](/imagens/atualizar_vaga.png)
+![Atualizaçãode um dos cadastros](imagens/atualizar_vaga.png)
 
 ### Passo 5:Remover um cadastro
 
@@ -102,7 +102,7 @@ este passo usa a função `remover()` que chama a função `ler_id()` que o usua
 existir for digito chama a função `remover_vaga()` do crud.py que utiliza um delete em que o where é o
 id digitado pelo usuario após isso tera uma função commit e assim o cadastro é deletado.
 
-![Remoção de um dos cadastros](/imagens/deletar_vaga.png)
+![Remoção de um dos cadastros](imagens/deletar_vaga.png)
 
 ## 3 explicação de uma função
 
